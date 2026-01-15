@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velora Luxe | Bracelets & Beauty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #c9a24d;
+      --black: #0f0f0f;
+      --cream: #faf7f2;
+      --soft: #e7dfcf;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--cream);
+      color: #222;
+    }
+    header {
+      background: var(--black);
+      color: white;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      letter-spacing: 2px;
+      margin: 0;
+      color: var(--gold);
+    }
+    header p {
+      margin: 6px 0 0;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      color: #ddd;
+    }
+    nav {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 26px;
+    }
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      padding: 70px 20px;
+      text-align: center;
+      background: linear-gradient(rgba(15,15,15,0.55), rgba(15,15,15,0.55)), url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover no-repeat;
+      color: white;
+    }
+    .hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+    .hero p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+    .hero .btn {
+      margin-top: 22px;
+      display: inline-block;
+      padding: 12px 30px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: 1px;
+      border-radius: 30px;
+    }
+    .hero .btn:hover { background: var(--gold); color: var(--black); }
+
+    .section-title {
+      text-align: center;
+      margin: 60px 0 30px;
+    }
+    .section-title h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--black);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+      padding: 0 24px 40px;
+    }
+    .card {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-6px); }
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 18px;
+      text-align: center;
+    }
+    .card-content h4 {
+      margin: 6px 0;
+      font-weight: 500;
+    }
+    .price {
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    .card-content a {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 20px;
+      background: var(--black);
+      color: white;
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
+    .card-content a:hover { background: var(--gold); color: var(--black); }
+
+    .about {
+      background: var(--soft);
+      padding: 50px 22px;
+      text-align: center;
+    }
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: var(--black);
+      color: #bbb;
+      text-align: center;
+      padding: 26px 16px;
+      font-size: 0.85rem;
+    }
+    footer span { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VELORA LUXE</h1>
+    <p>Luxury Bracelets & Beauty Essentials</p>
+    <nav>
+      <a href="#">HOME</a>
+      <a href="#collection">COLLECTION</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Where Elegance Meets Beauty</h2>
+    <p>Handpicked bracelets & cosmetics for a timeless luxury feel</p>
+    <a href="#collection" class="btn">EXPLORE COLLECTION</a>
+  </section>
+
+  <div class="section-title" id="collection">
+    <h3>Our Signature Collection</h3>
+  </div>
+
+  <section class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0" alt="Bracelet" />
+      <div class="card-content">
+        <h4>Golden Charm Bracelet</h4>
+        <div class="price">₹1,299</div>
+        <a href="#">Order via WhatsApp</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348" alt="Cosmetic" />
+      <div class="card-content">
+        <h4>Luxury Rose Lip Tint</h4>
+        <div class="price">₹899</div>
+        <a href="#">Order via WhatsApp</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618354691219-2c64f8f2f05d" alt="Bracelet" />
+      <div class="card-content">
+        <h4>Minimal Pearl Bracelet</h4>
+        <div class="price">₹1,099</div>
+        <a href="#">Order via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-title"><h3>About Velora Luxe</h3></div>
+    <p>
+      Velora Luxe is a modern luxury brand offering elegant bracelets and beauty essentials designed for those who appreciate subtle glamour. Each product is carefully selected to deliver premium quality, timeless style, and effortless sophistication.
+    </p>
+  </section>
+
+  <footer id="contact">
+    <p>Order on WhatsApp: +91-XXXXXXXXXX</p>
+    <p>© 2026 <span>Velora Luxe</span>. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
